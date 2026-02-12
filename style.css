@@ -1,0 +1,70 @@
+body{
+background-color: blanchedalmond;
+font-family: 'Poppins',sans-serif;
+font-style: initial;
+font-size: medium;
+}
+.about
+{
+    color: darkslategray;
+    width:450px;
+    padding: 10px;
+     
+}
+.get
+{
+     margin-left: 100px; 
+}
+.just
+{
+     display: flex;
+     }
+     .first
+     {
+        color: darkslategray;
+    width:450px;
+    margin-right: 100px;
+    
+     }
+     .zero
+     {
+        color: black;
+
+     }
+     .second
+     {
+        border:2px solid black;
+        width:450px;
+    margin-left: 500px;
+     }
+    .pr
+    {
+color: brown;
+    }
+    .dr
+    {
+color:brown
+    }
+    .me{
+         display: flex;
+    }
+    .third
+    {
+    color: darkslategray;
+    margin-left:100px;
+    width:450px;
+    }
+    .him
+    {
+        color:black
+    }
+    .fourth
+    {
+        color: darkslategray;
+          width:450px;
+          margin-right: 100px;
+    }
+    .if{
+        color:black;
+    }
+    
